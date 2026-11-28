@@ -962,6 +962,10 @@ table.progress td.done {
   border-top: 1px solid var(--color-border-default);
 }
 
+div#activity dt {
+  align-items: baseline;
+}
+
 body.action-login #content, body.action-login #main.nosidebar #content {
   background: inherit;
   border: 0;

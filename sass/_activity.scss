@@ -1,0 +1,7 @@
+div#activity {
+  // Core aligns dt items to flex-end, which drops the time and project to the
+  // last line when a long title wraps. Align to the first line instead.
+  dt {
+    align-items: baseline;
+  }
+}
