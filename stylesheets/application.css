@@ -212,7 +212,7 @@ div#content > h2 {
   padding: 8px 20px;
   margin: var(--negative-margin-on-content);
 }
-div#content > h2.inline-flex {
+div#content > h2.inline-flex, div#content > h2.inline-block {
   border: none;
   background: none;
   margin: -10px -8px 10px -16px;

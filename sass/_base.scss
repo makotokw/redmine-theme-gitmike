@@ -226,7 +226,9 @@ div#content {
     padding: 8px 20px;
     margin: var(--negative-margin-on-content);
 
-    &.inline-flex {
+    // Redmine 6.0+ renders the issue heading as h2.inline-block (followed by a status badge)
+    &.inline-flex,
+    &.inline-block {
       border: none;
       background: none;
       // negative mgrgin for parent (#content)
