@@ -103,11 +103,22 @@ h2, h3, h4 {
 #header a {
   color: var(--color-accent-fg);
 }
+#header a:hover {
+  color: var(--color-accent-fg);
+}
 #header > h1 {
   background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACPTkDJAAADiklEQVRYCdVXO0tjQRSehCiur2KDaGPhq1HERkUwAYvFRtBC9Ae42yhqYaWdtQiCgoIs+EIQRDAIgrCVprEVBG18BRtFCIqYxMfs+WbvDPdm5uq92WXZPXCYmTPnO9/J3JkzE8b+cwlT/tC/IkXE0ku6SnpGmiLllqIPG+bgA98/Jp8o0jhpklQSftTCFxhgf0uihE6QfkToNg8sYuQkXwmVJnUL7tWOGIjlSwDwSuDVz5hEwJAWluwHab5hTpjKy8tZc3MzKysrE+Pb21t2dHTEEomEGwT2DOkX0gMM3ASbBlG0XzUzM8MHBgb49PQ0f35+5tny9vbGV1ZWeF9fH19aWtLwVkzEfndjYucawVtbW9mcruPDw0NjDCs2OIyCs2s8asFgkCOoV7m6uuIFBQVuSYDDWCdQQIygyclJr9zKb2FhwRjL4gCXJqhiGog2HE+n0yqwn05TU5MWz+IAl5Cg7FBrLBiDg4MsP9/1QNjgendsbEw3/rJETBMpMjoyDofDPJlM+vnRDt9MJsOrq6sdMS0OcDkkTCPNcW5uzhEwl8Hm5qYW1+ICpxItgdraWuN5zyUJKlqmJD4rdqvj+ASLi4u5cBkxsVgsOwHtEyAH3OfCEWf44eGBv76+GgP6MaJqIk5FRYU9CXAJsZ+CuDS2t7ez4uJitre3x66vr6XZd/v4+MhGR0cZFTLW2dlpxysuewIx6dHS0iK6Ozs7bHt7W5p9t7u7u2x9fV3gurq67HjFZTeqUry8vCxWGUeovr6ev7y8+Fl15RuNRsWyn5+f88vLS/kJXEsxkhkn5fv7+/z+/l4C+MTEhArqtTM7O6vwGxsb4kcEAgHYwOEq4jpGxvF4XAUgbz41NeWVm2MFgZE6PDwssCUlJR9ex8gsShUsvba2pgIgUF1dnecEOjo6HNiGhgZg05WVlVq5D4ExSw7y8vKGTk5Ovtvt2MlSRkZGGH1TRn6Mjhh7enpiNTU1bH5+XrgQmXQV7fHxMTs9PR2iF9O7ryEHqKen5xsZ1KO0tbVVrABePoWFhY5fSH68tLRU1Y3u7m77fE6PUpkMlkw80dra2kQCNzc39uCOPtUM4dPf3y/twGrLLoN7bbExx+n7iWsRFZLGmoZCIZ5KpUQCkUgERw27/d33H837kqKLi4teYlitqqrS/po1NjaeYe7u7g6vHeOTyxebR2fcoo5r1SPu33H7CUix4w2oJUy4AAAAAElFTkSuQmCC") no-repeat 10px center;
   padding: 5px 45px 5px 47px;
   color: var(--color-fg-default);
   font-weight: var(--base-text-weight-semibold);
+}
+
+body.has-main-menu #header {
+  padding-block-end: 0;
+}
+
+#header > h1 {
+  min-block-size: 0;
 }
 
 @media only screen and (resolution >= 2dppx), only screen and (resolution >= 192dpi) {
@@ -353,6 +364,18 @@ a:link, a:visited {
   color: var(--color-fg-default);
   text-decoration: none;
   transition: background-color 0.12s ease-out;
+}
+
+#main-menu li a.selected,
+#main-menu li a.selected:hover {
+  box-shadow: none;
+}
+
+#main-menu li a.new-object {
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 10px 12px;
 }
 
 table.list td {

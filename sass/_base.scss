@@ -105,6 +105,11 @@ h2, h3, h4 {
 
   a {
     color: var(--color-accent-fg);
+
+    // Redmine 7.0 compatibility: override core's white hover color.
+    &:hover {
+      color: var(--color-accent-fg);
+    }
   }
 
   > h1 {
@@ -113,6 +118,16 @@ h2, h3, h4 {
     color: var(--color-fg-default);
     font-weight: var(--base-text-weight-semibold);
   }
+}
+
+// Redmine 7.0 compatibility: override core's added bottom padding.
+body.has-main-menu #header {
+  padding-block-end: 0;
+}
+
+// Redmine 7.0 compatibility: override core's forced minimum logo height.
+#header > h1 {
+  min-block-size: 0;
 }
 
 @media only screen and (resolution >= 2dppx),

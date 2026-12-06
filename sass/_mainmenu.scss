@@ -70,3 +70,17 @@
     }
   }
 }
+
+// Redmine 7.0 compatibility: drop core's added current-tab box-shadow.
+#main-menu li a.selected,
+#main-menu li a.selected:hover {
+  box-shadow: none;
+}
+
+// Redmine 7.0 compatibility: reset core's bordered "+" button back to a plain link.
+#main-menu li a.new-object {
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 10px 12px;
+}

@@ -1,7 +1,7 @@
 ## 2.0.0 (2026-xx-xx)
 
 New features:
-  - Support Redmine 6.0
+  - Support Redmine 6.0 and 7.0
   - Added mobile styling for the header and flyout menu
 
 Improvements:
@@ -12,7 +12,7 @@ Breaking changes:
 
 Development:
   - Replaced the legacy Gulp, Node Sass, and Compass build pipeline with Vite, Dart Sass, PostCSS, and Autoprefixer
-  - Added SCSS linting with stylelint and stylelint-config-standard-scss
+  - Added SCSS linting with Stylelint and stylelint-config-standard-scss
   - Modernized Sass sources for Dart Sass, including module-based color helpers and current CSS syntax
   - Removed the Gulp development workflow; use `yarn dev`, `yarn build`, and `yarn lint:scss`
   - Development now requires Node.js 20.19 or later, or Node.js 22.12 or later
