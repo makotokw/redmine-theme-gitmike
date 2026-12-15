@@ -1,7 +1,8 @@
 // Issue details and history
 
 /* stylelint-disable-next-line no-duplicate-selectors */
-div.issue {
+// Exclude #sticky-issue-header (also class="issue") from this box's negative margin.
+div.issue:not(#sticky-issue-header) {
   background: var(--color-issue-bg);
   padding: 20px;
   border: 1px solid var(--color-border-default);

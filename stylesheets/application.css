@@ -959,13 +959,13 @@ div.wiki hr::after {
 }
 
 /* stylelint-disable-next-line no-duplicate-selectors */
-div.issue {
+div.issue:not(#sticky-issue-header) {
   background: var(--color-issue-bg);
   padding: 20px;
   border: 1px solid var(--color-border-default);
   margin: -11px -11px 15px;
 }
-div.issue.tooltip {
+div.issue:not(#sticky-issue-header).tooltip {
   padding: 6px;
   margin: 0 0 6px;
 }
