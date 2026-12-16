@@ -1,10 +1,10 @@
 Redmine gitmike theme
 ==============
 
-This is a github-like theme for Redmine.
-It is based on A1 theme version 1.0.3 by Kirill Bezrukov www.redminecrm.com.
+This is a GitHub-like theme for Redmine.
+It is based on the A1 theme (version 1.0.3) by Kirill Bezrukov (www.redminecrm.com).
 
-![gitmike screnshot](./screenshot.png)
+![gitmike screenshot](./screenshot.png)
 
 ## Installation
 
@@ -25,12 +25,12 @@ git clone https://github.com/makotokw/redmine-theme-gitmike.git gitmike
 1. Open your redmine in a browser
 2. Login as admin user
 3. Go to ``Administration > Settings > Display``
-4. Select ``Gitmike`` on ``Theme``
+4. Select ``Gitmike`` as the ``Theme``
 
 ## Development
 
 ```
-# Redmine 5.x or earliar
+# Redmine 5.x or earlier
 cd redmine/public/theme
 # Redmine 6 or later
 #cd redmine/theme
