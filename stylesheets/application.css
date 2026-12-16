@@ -994,7 +994,7 @@ body.action-login #content, body.action-login #main.nosidebar #content {
   border: 0;
   box-shadow: none;
 }
-body.action-login #login-form table {
+body.action-login #login-form {
   padding: 3em;
   background: white;
   box-shadow: 0 0 3px var(--color-border-default);
