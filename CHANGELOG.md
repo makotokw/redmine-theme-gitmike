@@ -1,4 +1,4 @@
-## 2.0.0 (2026-xx-xx)
+## 2.0.0 (2026-12-16)
 
 New features:
   - Support Redmine 6.0 and 7.0
