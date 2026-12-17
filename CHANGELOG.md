@@ -8,6 +8,7 @@ Improvements:
   - Refined the main menu with a flatter navigation style
 
 Breaking changes:
+  - Dropped support for Redmine 4 and earlier
   - Removed legacy browser and IE-specific CSS hacks
 
 Development:
